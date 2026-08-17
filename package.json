@@ -1,0 +1,33 @@
+{
+  "name": "team-trivia",
+  "version": "1.0.0",
+  "description": "Team Trivia — a bilingual (English/Arabic) real-time team quiz game with mini-games, wagers and a final round.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node scripts/validate-content.js",
+    "sim": "node scripts/simulate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "trivia",
+    "quiz",
+    "game",
+    "socket.io",
+    "arabic",
+    "bilingual"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}
